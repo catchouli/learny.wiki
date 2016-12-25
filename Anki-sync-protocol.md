@@ -8,9 +8,11 @@ Operations are post requests and are made relative to the base url. For example,
 
 ## /sync/hostKey
 Authenticate, creating a session. Requires the username and password of the user who wishes to authenticate, and returns a session key.
+
 ### Parameters
 * 'u' - The username for authentication
 * 'p' - The password for authentication
+
 ### Response
 * 'key' - The generated session key, which ties this session to the session data on the server
 
