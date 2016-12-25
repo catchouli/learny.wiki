@@ -1,4 +1,4 @@
-** Warning: This protocol information has been reverse engineered from the anki (and ankidroid, and anki-sync-server) source code to the best of my abilities. It may be incorrect or inaccurate. Discussion at https://github.com/Catchouli/learny/issues/12 **
+** Warning: This protocol information has been reverse engineered from the anki (and ankidroid, and anki-sync-server) source code to the best of my abilities. It may be incomplete or incorrect. Discussion at https://github.com/Catchouli/learny/issues/12 **
 
 BASE_URL is the base url for syncing (e.g. "").
 
