@@ -2,7 +2,7 @@
 
 BASE_URL is the base url for syncing (e.g. "").
 
-Operations are post requests and are made relative to the base url. For example, the operation "/sync/hostKey" is a POST request to the address "${BASE_URL}/sync/hostKey", with the parameters and response as below. Responses are in json.
+Operations are post requests and are made relative to the base url. For example, the operation "/sync/hostKey" is a POST request (multipart/formdata) to the address "${BASE_URL}/sync/hostKey", with the parameters and response as below. Responses are in json.
 
 # Operations:
 
