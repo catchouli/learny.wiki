@@ -4,13 +4,13 @@ Operations are post requests and are made relative to the base url. For example,
 
 Operations:
 
-## /sync/hostKey
-## /sync/meta
-## /sync/start
-## /sync/applyChanges
-## /sync/chunk
-## /sync/applyChunk
-## /sync/sanityCheck2
-## /sync/finish
-## /sync/upload
-## /sync/download
+### /sync/hostKey
+### /sync/meta
+### /sync/start
+### /sync/applyChanges
+### /sync/chunk
+### /sync/applyChunk
+### /sync/sanityCheck2
+### /sync/finish
+### /sync/upload
+### /sync/download
