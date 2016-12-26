@@ -2,14 +2,14 @@
 
 BASE_URL is the base url for syncing (e.g. "").
 
-Operations are post requests and are made relative to the base url. For example, the operation "/sync/hostKey" is a POST request (multipart/formdata) to the address "${BASE_URL}/sync/hostKey", with the parameters and response as below. Responses are in json.
+Operations are post requests and are made relative to the base url. For example, the operation "/sync/hostKey" is a POST request (multipart/formdata) to the address "${BASE_URL}/sync/hostKey", with the parameters and response as below. Some of the parameters are sent as post parameters (e.g. the host key), and the rest is sent as JSON encoded data in the attached file called 'data'. Responses are in json.
 
 # Operations:
 
 ## /sync/hostKey
 Authenticate, creating a session. Requires the username and password of the user who wishes to authenticate, and returns a session key.
 
-### Parameters
+### JSON ('data') Parameters
 * 'u' - The username for authentication
 * 'p' - The password for authentication
 
