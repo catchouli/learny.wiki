@@ -17,7 +17,7 @@ none
 * 'p' - The password for authentication
 
 ### Response
-* 'key' - The generated session key, which ties this session to the session data on the server, or none if authentication failed
+* 'key' - The generated session key, which ties this session to the session data on the server, or an error. Required in other requests
 
 ## /sync/meta
 
@@ -26,10 +26,11 @@ none
 * 's' - The sync key (presumably), generated randomly by the client for a single sync operation, to prevent another client from syncing at the same time. Only one client should be able to sync at once.
 
 ### JSON ('data') Parameters
-none
+* 'cv' - Client version, comma separated values "client,version,platform" e.g. "ankidesktop,2.0.13,blarg". Anki sync server has special behaviour for "ankidroid,2.3,*"+ and "ankidesktop,2.0.13,*"+ so you might want to choose one of those if using it, otherwise you will get the old response (see below).
 
 ### Response
-(unknown)
+Anki 2.0.13+ and AnkiDroid 2.3+:
+
 
 ## /sync/start
 ## /sync/applyChanges
